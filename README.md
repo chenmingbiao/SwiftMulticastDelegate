@@ -1,3 +1,5 @@
+
+
 # SwiftMulticastDelegate
 [English](README.md) | [中文版](README_zh.md)
 
@@ -13,7 +15,7 @@ Implementing multi cast of delegate in Swift. Fully compatible with Swift 6 Stri
 
 #### 1. Manual:
 
-Copy `SwiftMulticastDelegate.swift` to your project
+Copy `Source/SwiftMulticastDelegate.swift` to your project
 
 #### 2. CocoaPods:
 
